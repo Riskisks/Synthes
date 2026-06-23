@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LocalSpeechCoursework/LocalSpeechCoursework.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LocalSpeechCoursework.Tests/LocalSpeechCoursework.Tests.csproj" />
+  </Folder>
+</Solution>
